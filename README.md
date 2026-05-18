@@ -1,6 +1,7 @@
 # Take Home Test
-This repository is the submission for my Take home test for Mayhem Games. 
-Note: Required Plugin- Update Rate Optimisation Blueprint Nodes. https://www.fab.com/listings/67102b1e-b955-4ad3-927e-240b4c2b8101
+This repository is the submission for my Take home test for Mayhem Games.  
+Note: Required Plugin- Update Rate Optimisation Blueprint Nodes.  
+https://www.fab.com/listings/67102b1e-b955-4ad3-927e-240b4c2b8101
 
 ## Controls
  
